@@ -2,6 +2,25 @@
 
 Test repository for Figma MCP integration with Cursor.
 
+## Quick Navigator Implementation
+
+This repository includes a React implementation of the **弥生給与 Next - クイックナビゲーター（導入）** screen from Figma.
+
+### Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 to preview the page.
+
+### Build
+
+```bash
+npm run build
+```
+
 ## Setup
 
 ### Option 1: Install the Figma plugin (recommended)
