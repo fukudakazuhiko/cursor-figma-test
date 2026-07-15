@@ -35,6 +35,19 @@ After opening the project in Cursor, authenticate with Figma under **Settings �
 
 The agent can use Figma MCP tools such as `get_design_context`, `get_screenshot`, and `get_variable_defs`.
 
+## Implemented design
+
+Figma node `9131:50804` — **クイックナビゲーター：弥生給与（やよいの給与計算）からの移行情報**
+
+A Vite + React + TypeScript app implementing the 5-step Pendo tutorial for the 明細（入力） screen.
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173` to view the interactive tutorial walkthrough.
+
 ## References
 
 - [Figma MCP server documentation](https://developers.figma.com/docs/figma-mcp-server/)
